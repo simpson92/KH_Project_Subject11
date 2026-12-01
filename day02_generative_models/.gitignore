@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+results/
+.cache/
+huggingface/
+*:Zone.Identifier
