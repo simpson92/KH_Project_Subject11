@@ -4,3 +4,10 @@
 **/models/
 *.pt
 *.pth
+**/results/
+**/reports/*/qa_results.csv
+**/reports/*/synthetic_metadata.csv
+**/reports/*/vae_loss_*.csv
+.venv/
+__pycache__/
+*.pyc
