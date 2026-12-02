@@ -1,0 +1,19 @@
+# Python / local editor
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+
+# Provided source and generated datasets
+data/day03_student_data/
+dataset/
+results/
+
+# Generated CSV (직접 기록한 Human QA CSV는 남김)
+reports/**/*.csv
+!reports/**/*_human_qa.csv
+
+# OS
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
